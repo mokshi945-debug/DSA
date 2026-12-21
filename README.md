@@ -20,11 +20,12 @@ Maintained by the Aqua extension
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Total%20Solved-0-0284c7?style=flat-square" alt="Total Solved" />
-  <img src="https://img.shields.io/badge/Easy-0-00b8a3?style=flat-square" alt="Easy" />
+  <img src="https://img.shields.io/badge/Total%20Solved-1-0284c7?style=flat-square" alt="Total Solved" />
+  <img src="https://img.shields.io/badge/Easy-1-00b8a3?style=flat-square" alt="Easy" />
   <img src="https://img.shields.io/badge/Medium-0-ffc01e?style=flat-square" alt="Medium" />
   <img src="https://img.shields.io/badge/Hard-0-ff375f?style=flat-square" alt="Hard" />
-  <img src="https://img.shields.io/badge/Last%20Synced-Unavailable-65a30d?style=flat-square" alt="Last Synced" />
+  <img src="https://img.shields.io/badge/Python-1-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Last%20Synced-2026--12--21-65a30d?style=flat-square" alt="Last Synced" />
 </p>
 
 > 🚀 A centralized, multi-platform repository for Coding solutions across **LeetCode**, **HackerRank**, **GeeksforGeeks**, and **CodeChef**.
@@ -41,17 +42,17 @@ Maintained by the Aqua extension
 
 | Platform | Directory | Solved | Status |
 | :--- | :--- | ---: | :--- |
-| No solutions yet | — | 0 | — |
+| <img src="https://raw.githubusercontent.com/chimataraghuram/Aqua/main/public/images/platforms/leetcode.png" width="16" height="16" align="absmiddle" alt="" /> **LeetCode** | [`LeetCode/`](LeetCode/) | 1 | 🟢 Active |
 
 </td>
 <td align="center" valign="top">
 
 | Difficulty | Solved | Ratio | Progress |
 | :--- | ---: | ---: | :--- |
-| 🟢 Easy | 0 | 0.0% | `░░░░░░` |
+| 🟢 Easy | 1 | 100.0% | `██████` |
 | 🟡 Medium | 0 | 0.0% | `░░░░░░` |
 | 🔴 Hard | 0 | 0.0% | `░░░░░░` |
-| 🏆 Total | 0 | 0.0% | — |
+| 🏆 Total | 1 | 100.0% | Python |
 
 </td>
 </tr>
@@ -65,23 +66,128 @@ Maintained by the Aqua extension
 
 <table align="center">
 <tr><th>Active Coding Days (last 12 months)</th><th>Current Coding Streak</th><th>Longest Coding Streak</th></tr>
-<tr><td align="center">0</td><td align="center">0 days</td><td align="center">0 days</td></tr>
+<tr><td align="center">1</td><td align="center">1 days</td><td align="center">1 days</td></tr>
 </table>
 
-<p align="center">Counts unique problems with recorded acceptance dates across supported platforms. Calendar time zone: UTC. Streaks use all recorded dates.</p>
+<p align="center">Counts unique problems with recorded acceptance dates across supported platforms. Calendar time zone: Asia/Calcutta. Streaks use all recorded dates.</p>
 
 ---
 
 <h3 align="center">📚 Solved Problems Catalog</h3>
+
+<h4 align="center">Smart Problem Search</h4>
+
+<p align="center">Open the full catalog and use your browser’s Find command to look up a problem by name.</p>
 
 <div align="center">
 <table align="center">
 <tr><td align="center">
 
 <details>
-<summary align="center">Click to view all 0 solved problems</summary>
+<summary align="center">Browse by difficulty</summary>
 
-No problems synced yet.
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">Easy (1)</summary>
+
+| Solution | Platform |
+| :--- | :---: |
+| [9. Palindrome Number](LeetCode/0009-palindrome-number/0009-palindrome-number.py) | LeetCode |
+
+</details>
+
+</td></tr>
+</table>
+</div>
+
+</details>
+
+</td></tr>
+</table>
+</div>
+
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">Browse by language</summary>
+
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">Python (1)</summary>
+
+| Solution | Platform |
+| :--- | :---: |
+| [9. Palindrome Number](LeetCode/0009-palindrome-number/0009-palindrome-number.py) | LeetCode |
+
+</details>
+
+</td></tr>
+</table>
+</div>
+
+</details>
+
+</td></tr>
+</table>
+</div>
+
+---
+
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">Click to view all 1 solved problems</summary>
+
+<table align="center">
+<tr>
+<td valign="top">
+
+| # | Problem | Platform | Difficulty | Solution | Tags |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/submissions/2221895917/) | LeetCode | <kbd>🟢 Easy</kbd> | [Python](LeetCode/0009-palindrome-number/0009-palindrome-number.py) | — |
+
+</td>
+</tr>
+</table>
+
+</details>
+
+</td></tr>
+</table>
+</div>
+
+---
+
+<div align="center">
+<table align="center">
+<tr><td align="center">
+
+<details>
+<summary align="center">🏷️ Click to browse problems by Platform</summary>
+
+<table align="center">
+<tr>
+<td valign="top">
+
+#### LeetCode
+
+| Problem | Solution |
+| --- | --- |
+| [9. 9. Palindrome Number](https://leetcode.com/problems/palindrome-number/submissions/2221895917/) | [Python](LeetCode/0009-palindrome-number/0009-palindrome-number.py) |
+
+</td>
+</tr>
+</table>
 
 </details>
 
